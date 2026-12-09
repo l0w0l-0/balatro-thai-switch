@@ -36,7 +36,10 @@
 |---|---|
 | เครื่อง | Nintendo Switch ที่ลง **Atmosphere** (custom firmware) |
 | เกม | **Balatro** ของตัวเอง (Title ID `0100CD801CE5E000`) |
-| เวอร์ชันที่ทดสอบ | 1.0.1o (อัปเดต v851968) |
+| เวอร์ชันเกม | **Ver. 1.1.3** (ในเกมจะแสดงว่า 1.0.1o) |
+
+**วิธีเช็กเวอร์ชันเกม:** ที่หน้า HOME เลื่อนไปที่ไอคอน Balatro แล้วกดปุ่ม **+** หรือ **−** ดูตัวเลข **Ver.** ใต้ชื่อเกม
+ถ้าต่ำกว่า 1.1.3 แนะนำให้อัปเดตเกมก่อน (เวอร์ชันอื่นอาจใช้ได้ แต่บางจุดอาจไม่เป็นภาษาไทย)
 
 ## 🖼️ ตัวอย่างคำแปล
 
@@ -53,7 +56,7 @@
 เช็กว่าโฟลเดอร์อยู่ที่ `atmosphere/contents/0100CD801CE5E000/romfs/` และปิดเกมให้สนิท (กด Home แล้วกดปิดซอฟต์แวร์) แล้วเปิดใหม่
 
 **เกมเวอร์ชันอื่นใช้ได้ไหม**
-น่าจะได้ ตัวโหลดจะข้ามจุดที่แก้ไม่ได้เอง แต่ทดสอบจริงแค่ 1.0.1o
+น่าจะได้ ตัวโหลดจะข้ามจุดที่แก้ไม่ได้เอง เกมไม่เด้ง แต่ทดสอบจริงแค่ Ver. 1.1.3 ถ้าเวอร์ชันไม่ตรง บางปุ่มหรือบางข้อความอาจยังเป็นภาษาอังกฤษ
 
 **ใช้กับ Balatro บน PC / มือถือได้ไหม**
 ไม่ได้ แพ็กนี้ทำมาสำหรับ Switch ถ้าเล่นบน PC ใช้ [ม็อดต้นฉบับ](https://github.com/korewaChino/balatro-thai) ได้เลย
@@ -78,6 +81,8 @@ Thai translation for **Balatro on Nintendo Switch** (Atmosphere LayeredFS).
 - Full Thai translation (human-translated, from *Thai Balatro – Soberized Edition*)
 - UI layout and font size tuned so Thai fits on the Switch screen
 - **Contains no game files.** A small loader in `conf.lua` applies the UI patches in memory at boot, the same way Lovely does on PC. Unmatched patches are skipped, and any error falls back to the unmodified game.
+
+**Tested with:** game Ver. 1.1.3 (shown as 1.0.1o in-game). Check it on the HOME menu: highlight Balatro, press **+** or **−**, read **Ver.** under the title.
 
 **Install:** download the [latest release](https://github.com/l0w0l-0/balatro-thai-switch/releases/latest), extract it, copy the `atmosphere` folder to the root of your SD card, then choose **ไทย** in *Settings → Language*.
 

@@ -13,7 +13,10 @@ Balatro ภาษาไทย สำหรับ Nintendo Switch (Atmosphere)
 
 หมายเหตุ
 - ต้องเป็นเครื่องที่ลง Atmosphere (custom firmware) และมีเกม Balatro ของตัวเองอยู่แล้ว
-- ทดสอบกับเกมเวอร์ชัน 1.0.1o (อัปเดต v851968)
+- ทดสอบกับเกม Ver. 1.1.3 (ในเกมแสดง 1.0.1o)
+  วิธีเช็กเวอร์ชัน: หน้า HOME เลื่อนไปที่ไอคอน Balatro > กดปุ่ม + หรือ -
+  ดูตัวเลข "Ver." ใต้ชื่อเกม ถ้าเวอร์ชันต่ำกว่า 1.1.3 ให้อัปเดตเกมก่อน
+  เวอร์ชันอื่นอาจใช้ได้ แต่บางจุดอาจไม่เป็นภาษาไทย
 - ม็อดนี้ไม่มีไฟล์ของตัวเกมอยู่ข้างใน มีแค่คำแปล ฟอนต์ รูป และตัวโหลด
   ที่แก้หน้าจอเกมให้รองรับภาษาไทยตอนเปิดเกม
 - ข้อความที่ยังไม่ได้แปลจะแสดงเป็นภาษาอังกฤษ
@@ -29,6 +32,7 @@ Balatro ภาษาไทย สำหรับ Nintendo Switch (Atmosphere)
 ------------------------------------------------------------
 Balatro Thai translation for Nintendo Switch (Atmosphere LayeredFS).
 Install: copy the "atmosphere" folder to the root of your SD card, then pick
-"ไทย" in Settings > Language. Contains no game files. Translation, font and
+"ไทย" in Settings > Language. Tested with game Ver. 1.1.3 (HOME menu >
+highlight Balatro > press + or - to see "Ver."). Contains no game files. Translation, font and
 art by korewaChino & Aikoyori (MIT). Switch port and loader by
 Pameka Makloy (GitHub: l0w0l-0) - https://github.com/l0w0l-0/balatro-thai-switch
